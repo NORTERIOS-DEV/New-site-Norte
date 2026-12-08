@@ -29,7 +29,6 @@ const municipios = [
   'Placas',
   'Senador José Porfírio',
   'Pacajá',
-  'Brasil Novo',
 ]
 
 const parceiros = ['FIEPA', 'Norte Energia', 'Mídias Educativas', 'Synergia']
